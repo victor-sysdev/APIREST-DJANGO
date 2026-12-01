@@ -1,0 +1,26 @@
+[
+{
+  "model": "voz.voz",
+  "pk": 1,
+  "fields": {
+    "ruido": "0101",
+    "comando": "Ligar motor"
+  }
+},
+{
+  "model": "voz.voz",
+  "pk": 2,
+  "fields": {
+    "ruido": "0101",
+    "comando": "Ligar motor"
+  }
+},
+{
+  "model": "voz.voz",
+  "pk": 3,
+  "fields": {
+    "ruido": "0101010101010101",
+    "comando": "ligar_luz"
+  }
+}
+]
